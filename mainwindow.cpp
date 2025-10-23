@@ -6,9 +6,16 @@ MainWindow::MainWindow(QWidget *parent)
     , ui(new Ui::MainWindow)
 {
     ui->setupUi(this);
+    this->connectionInterface = new ConnectionModule(this);
 }
 
 MainWindow::~MainWindow()
 {
     delete ui;
 }
+
+void MainWindow::on_ConnectionPB_clicked()
+{
+    connectionInterface->startConnection(ui->IPInput->text(), ui->PortInput->text().toInt());
+}
+

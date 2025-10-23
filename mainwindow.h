@@ -2,6 +2,7 @@
 #define MAINWINDOW_H
 
 #include <QMainWindow>
+#include <connectionmodule.h>
 
 QT_BEGIN_NAMESPACE
 namespace Ui {
@@ -17,7 +18,11 @@ public:
     MainWindow(QWidget *parent = nullptr);
     ~MainWindow();
 
+private slots:
+    void on_ConnectionPB_clicked();
+
 private:
+    ConnectionModule *connectionInterface;
     Ui::MainWindow *ui;
 };
 #endif // MAINWINDOW_H
