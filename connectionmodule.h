@@ -14,6 +14,7 @@ public:
 
 public slots:
     void connectedSlot();
+    void disconnectedSlot();
 
 private:
     QTcpSocket connectionSocket;
