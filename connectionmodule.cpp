@@ -9,7 +9,9 @@ ConnectionModule::ConnectionModule(QObject *parent)
 
 void ConnectionModule::startConnection(const QString & ip, qint16 port)
 {
-    connectionSocket.connectToHost(ip, port);
+    if(connectionSocket.state() != QAbstractSocket::ConnectedState)    connectionSocket.connectToHost(ip, port);
+    else    QMessageBox::critical(qobject_cast<QWidget*>(parent()), "Invalid Command", "Already Connected");
+
 }
 
 void ConnectionModule::connectedSlot()
