@@ -16,6 +16,7 @@ SOURCES += \
 
 HEADERS += \
     connectionmodule.h \
+    constants.h \
     mainwindow.h
 
 FORMS += \
