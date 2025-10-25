@@ -11,13 +11,16 @@ class ConnectionModule : public QObject
 public:
     explicit ConnectionModule(QObject *parent = nullptr);
     void startConnection(const QString & ip, qint16 port);
+    void sendColor(int red=255, int green=255, int blue=255);
 
 public slots:
     void connectedSlot();
     void disconnectedSlot();
+    void dataSentSlot();
 
 private:
     QTcpSocket connectionSocket;
+    QString turnTo3Digits(int) const;
 };
 
 #endif // CONNECTIONMODULE_H

@@ -21,6 +21,8 @@ public:
 private slots:
     void on_ConnectionPB_clicked();
 
+    void on_SendPB_clicked();
+
 private:
     ConnectionModule *connectionInterface;
     Ui::MainWindow *ui;
