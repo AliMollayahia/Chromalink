@@ -7,6 +7,8 @@ MainWindow::MainWindow(QWidget *parent)
 {
     ui->setupUi(this);
     this->connectionInterface = new ConnectionModule(this);
+    ui->IPInput->setText("127.0.0.1");
+    ui->PortInput->setText("80");
 }
 
 MainWindow::~MainWindow()
