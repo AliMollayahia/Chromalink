@@ -32,11 +32,11 @@ void ConnectionModule::disconnectedSlot()
     QMessageBox::critical(qobject_cast<QWidget*>(parent()), "Disconnection", "Connection Lost.");
 }
 
-void ConnectionModule::sendColor(int red, int green, int blue)
+void ConnectionModule::sendColor(int red, int green, int blue, int alpha)
 {
     static QByteArray data;
+    data = (turnTo3Digits(red) + turnTo3Digits(green) + turnTo3Digits(blue) + QString::number(alpha)).toUtf8();
     qDebug() << data;
-    data = (turnTo3Digits(red) + turnTo3Digits(green) + turnTo3Digits(blue)).toUtf8();
 
     connectionSocket.write(data);
 }

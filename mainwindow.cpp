@@ -24,7 +24,11 @@ void MainWindow::on_ConnectionPB_clicked()
 
 void MainWindow::on_SendPB_clicked()
 {
-    connectionInterface->sendColor(ui->RedSlider->value(), ui->BlueSlider->value(), ui->GreenSlider->value());
+    int alpha = ui->AlphaSlider->value();
+    connectionInterface->sendColor((ui->RedSlider->value() * alpha) / 5
+                                   , (ui->BlueSlider->value() * alpha) / 5
+                                   , (ui->GreenSlider->value() * alpha) / 5
+                                   , ui->AlphaSlider->value());
 }
 
 
