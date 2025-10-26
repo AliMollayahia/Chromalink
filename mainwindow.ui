@@ -88,6 +88,13 @@
       </widget>
      </item>
      <item>
+      <widget class="QPushButton" name="DisconnectPB">
+       <property name="text">
+        <string>Disconnect</string>
+       </property>
+      </widget>
+     </item>
+     <item>
       <spacer name="Spacer">
        <property name="orientation">
         <enum>Qt::Orientation::Vertical</enum>

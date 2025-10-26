@@ -12,6 +12,7 @@ public:
     explicit ConnectionModule(QObject *parent = nullptr);
     void startConnection(const QString & ip, qint16 port);
     void sendColor(int red=255, int green=255, int blue=255);
+    void disconnectFromServer();
 
 public slots:
     void connectedSlot();

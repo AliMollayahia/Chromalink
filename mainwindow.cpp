@@ -27,3 +27,9 @@ void MainWindow::on_SendPB_clicked()
     connectionInterface->sendColor(ui->RedSlider->value(), ui->BlueSlider->value(), ui->GreenSlider->value());
 }
 
+
+void MainWindow::on_DisconnectPB_clicked()
+{
+    connectionInterface->disconnectFromServer();
+}
+

@@ -53,3 +53,8 @@ void ConnectionModule::dataSentSlot()
 {
     QMessageBox::information(qobject_cast<QWidget*>(parent()), "Color Sent", "Successfully Sent.");
 }
+
+void ConnectionModule::disconnectFromServer()
+{
+    connectionSocket.disconnectFromHost();
+}
